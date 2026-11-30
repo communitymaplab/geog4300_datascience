@@ -104,8 +104,8 @@ Before touching our held-out test set—which acts as a final, one-time exam—w
 * **Why we group by county:** Because adjacent census tracts share similar climate and land cover characteristics, standard random folds would leak spatial information across the training/validation boundary. Grouping by `county_fips` forces the model to predict tree canopy in entirely unseen counties during every round.
 
 We compare two candidate models across these folds:
-1. **Elastic Net Regression (`glmnet`):** A regularized linear baseline that shrinks coefficients to handle strongly correlated remote-sensing indices (`ndvi`, `ndbi`, `ndwi`, `lst_c`).
-2. **Random Forest (`ranger`):** A non-linear ensemble of decision trees capable of capturing complex interactions (such as how elevation and precipitation jointly shape forest cover across coastal vs. inland regions).
+1. **Elastic Net Regression (`glmnet`):** A regularized linear baseline that shrinks coefficients ("tuning the penalty") to handle strongly correlated remote-sensing indices (`ndvi`, `ndbi`, `ndwi`, `lst_c`). Tuning the "mixture" controls the way these coefficients are shrunk.
+2. **Random Forest (`ranger`):** A non-linear ensemble of decision trees capable of capturing complex interactions (such as how elevation and precipitation jointly shape forest cover across coastal vs. inland regions). The "mtry" hyperparameter controls how many independent variables are included at each split of the decision tree. The "min_n" hyperparameter specifies the minimum number of observations required in a terminal node, controlling how deep and granular the trees can become.
 
 ```{r models}
 # 1. Baseline: Regularized Linear Regression (tuned penalty & mixture)
@@ -133,7 +133,6 @@ Because we cannot know the ideal settings ahead of time, `tune_grid()` uses **gr
 
 * **Testing candidate combinations (`grid = 10`):** `tidymodels` automatically generates 10 distinct, space-filling combinations of hyperparameter values for each model. It trains and evaluates every combination across all 5 cross-validation folds ($10 \text{ combinations} \times 5 \text{ folds} = 50 \text{ model fits per algorithm}$) to see which settings produce the lowest prediction error.
 * **Balancing speed vs. precision:** A small grid of 10 keeps computation fast while still exploring a broad range of model behavior—ideal for exploratory analysis or classroom demonstrations. In a final production workflow, increasing this grid (e.g., `grid = 25` or `30`) searches the parameter space more finely to squeeze out incremental gains in accuracy.
-
 
 We also save the resulting tuned model to an rds file since it takes awhile to run.
 
