@@ -324,7 +324,7 @@
     "href": "labs.html#data-sprints",
     "title": "Labs",
     "section": "Data sprints!",
-    "text": "Data sprints!\n\nMidterm data sprint: Midterm data repostory"
+    "text": "Data sprints!\n\nMidterm data sprint: Midterm data repostory\nFinal data spring: Final data sprint"
   },
   {
     "objectID": "modules/index.html",
@@ -551,7 +551,7 @@
     "href": "modules/m8_tests_association.html#course-materials",
     "title": "Module 8: Tests of association",
     "section": "Course materials",
-    "text": "Course materials\n\nScripts\n\nS20: Correlation\nS21: Univariate regression\nS22: Multivariate regression\n\n\n\nSlides for class\n\nL15: Correlation and writing about numbers\nL16: Univariate regression",
+    "text": "Course materials\n\nScripts\n\nS20: Correlation\nS21: Univariate regression\nS22: Multivariate regression\nS23: Machine learning 101\n\n\n\nSlides for class\n\nL15: Correlation and writing about numbers\nL16: Univariate regression",
     "crumbs": [
       "Home",
       "Module 8-Tests of association"
