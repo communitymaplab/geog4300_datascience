@@ -14,10 +14,9 @@ I'll leave comments for the labs on the README page.
 - Lab 3: [Lab 3 master repository](https://github.com/Geog4-6300-Fall-2026/geog4300_lab3){target="_blank"}
 - Lab 4: [Lab 4 master repository](https://github.com/Geog4-6300-Fall-2026/geog4300_lab4_master){target="_blank"}
 - Lab 5: [Lab 5 master repository](https://github.com/Geog4-6300-Fall-2026/geog4300_lab5_master){target="_blank"}
-- Lab 6: 
-- Lab 7:
+- Lab 6: [Lab 6 master repository](https://github.com/Geog4-6300-Fall-2026/geog4300_lab6_master){target="_blank"}
 
 ## Data sprints!
 
 - Midterm data sprint: [Midterm data repostory](https://github.com/Geog4-6300-Fall-2026/geog4300_datasprint_midterm/tree/main){target="_blank"}
-- Final data spring: [Final data sprint](https://github.com/Geog4-6300-Fall-2026/geog4300_finalsprint){target="_blank"}
+- Final data sprint: [Final data sprint](https://github.com/Geog4-6300-Fall-2026/geog4300_finalsprint){target="_blank"}
