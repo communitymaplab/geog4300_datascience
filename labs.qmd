@@ -20,3 +20,4 @@ I'll leave comments for the labs on the README page.
 ## Data sprints!
 
 - Midterm data sprint: [Midterm data repostory](https://github.com/Geog4-6300-Fall-2026/geog4300_datasprint_midterm/tree/main){target="_blank"}
+- Final data spring: [Final data sprint](https://github.com/Geog4-6300-Fall-2026/geog4300_finalsprint){target="_blank"}
