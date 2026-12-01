@@ -9,6 +9,12 @@ editor_options:
   chunk_output_type: console
 ---
 
+Urban and regional tree canopy provides important environmental benefits, including cooling land surface temperatures, improving air quality, reducing stormwater runoff, and supporting biodiversity. However, canopy cover varies substantially across the western United States due to differences in climate, topography, land cover, and patterns of human settlement. 
+
+In this analysis, we ask: Can we accurately predict census *tract-level tree canopy cover* using remotely sensed environmental variables and land cover data? Using census tracts from California, Oregon, and Washington, we compare a regularized linear model (Elastic Net) and a non-linear machine learning model (Random Forest) to determine which approach best captures the relationships between vegetation indices, temperature, precipitation, elevation, development intensity, and observed tree canopy cover. 
+
+The ultimate goal is both predictive accuracy and a better understanding of the environmental factors most strongly associated with urban and regional tree canopy patterns.
+
 ## 1. Setup & Data Loading
 
 We use `tidymodels` to structure a reproducible machine learning pipeline and prevent data leakage between training and testing sets.
@@ -129,6 +135,8 @@ We use `workflow_set()` to tune and evaluate both models across the exact same c
 
 Unlike standard regression coefficients—which the algorithm learns directly from the data—**hyperparameters** are structural settings for the model we have to choose *before* training begins. Think of it like cooking: parameters are the exact internal temperatures and chemical changes happening inside the oven, while hyperparameters are the dials you set on the outside—oven temperature, rack position, and baking time.
 
+The `grid = 10` argument means we're testing ten different hyperparameter settings for each model. For Elastic Net, those are combinations of penalty and mixture. For Random Forest, they're combinations of mtry and min_n. Each combination is evaluated using five-fold cross-validation, and the model settings that produce the lowest prediction error are selected.
+
 Because we cannot know the ideal settings ahead of time, `tune_grid()` uses **grid search**:
 
 * **Testing candidate combinations (`grid = 10`):** `tidymodels` automatically generates 10 distinct, space-filling combinations of hyperparameter values for each model. It trains and evaluates every combination across all 5 cross-validation folds ($10 \text{ combinations} \times 5 \text{ folds} = 50 \text{ model fits per algorithm}$) to see which settings produce the lowest prediction error.
@@ -147,7 +155,7 @@ wf_set <- workflow_set(
 tune_file <- here("data/gee_lstdata/lstdata_tune_results.rds")
 
 # Delete the old cached file once (or comment out unlink() after running)
-if (file.exists(tune_file)) file.remove(tune_file)
+#if (file.exists(tune_file)) file.remove(tune_file)
 
 if (!file.exists(tune_file)) {
   tune_results <- wf_set %>%
@@ -214,10 +222,16 @@ Finally, we inspect which physical variables drive predictions and plot predicte
 #| fig-height: 6
 #| fig-width: 8
 
-# 1. Permutation Variable Importance
+# 1. Permutation Variable Importance (table and graphed)
+vi_tbl <- final_fit %>%
+  extract_fit_parsnip() %>%
+  vi()
+
+vi_tbl
+
 final_fit %>%
   extract_fit_parsnip() %>%
-  vip(num_features = 12, aesthetics = list(fill = "#2c7fb8")) +
+  vip(num_features = 12, plot_args = list(fill = "#2c7fb8")) +
   labs(
     title = "Top Predictors of Census Tract Tree Canopy Cover",
     subtitle = "Permutation importance from tuned Random Forest"
@@ -234,7 +248,11 @@ state_metrics <- test_predictions %>%
   summarize(
     rsq  = rsq_vec(truth = tree_cover_pct, estimate = .pred),
     rmse = rmse_vec(truth = tree_cover_pct, estimate = .pred),
-    label = sprintf("R² = %.2f\nRMSE = %.1f%%", rsq, rmse),
+    mae  = mae_vec(truth = tree_cover_pct, estimate = .pred),
+    label = sprintf(
+      "R² = %.2f\nRMSE = %.1f%%\nMAE = %.1f%%",
+      rsq, rmse, mae
+    ),
     .groups = "drop"
   )
 
