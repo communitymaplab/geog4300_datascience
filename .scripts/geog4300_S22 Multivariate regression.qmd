@@ -100,7 +100,7 @@ tm_shape(dlsf_outliers) +
   tm_dots("outlier")
 ```
 
-There are many ways to identify and deal with outliers. You can (1) top or bottom code them, (2) interpolate values from your model, (3) add additional control variables, or ($) remove observations if you feel they are spurious. 
+There are many ways to identify and deal with outliers. You can (1) top or bottom code them, (2) interpolate values from your model, (3) add additional control variables, or (4) remove observations if you feel they are spurious. 
 
 One easy option is to see if the model results change much if you just remove the outliers. This allows you to assess whether they change the "headline story" of your model. If they don't, you may choose to leave them be. 
 
@@ -131,5 +131,15 @@ model_all_st1<-lm(AvgDLSpF~Latitude+elev100+dist50+State,data=dlsf1)
 summary(model_all_st1)
 
 tab_model(model_all_st,model_all_st1)
+```
+
+#You try it!
+
+The script below loads data from Lab 5. Run a regression with co2 as the dependent variable and renew_share,urb_pct,pct_65over and oecd_climpol_stringent as the independent variables. What do you notice? What do model diagnostics tell you?
+
+```{r}
+climpol<-read_csv("data/climpolicy_combined.csv") 
+climpol_20<-climpol %>%
+  filter(year==2020)
 ```
 
