@@ -14,8 +14,6 @@ website:
         text: Course data
       - href: labs.qmd
         text: Course labs
-      - href: learning_standards.qmd
-        text: Learning standards
       - href: resources.qmd
         text: Resources
 
@@ -26,29 +24,36 @@ website:
         aria-label: GitHub
 
   sidebar:
-    - id: modules-sidebar
-      title: "Course Modules"
-      style: docked
-      search: true
-      contents:
-        - href: modules/index.qmd
-          text: Module overview
-        - href: modules/m1_introduction.qmd
-          text: Module 1-Introduction to R
-        - href: modules/m2_datastructure.qmd
-          text: Module 2-Data Structure and Formats
-        - href: modules/m3_datawrangling.qmd
-          text: Module 3-Data wrangling
-        - href: modules/m4_data_visualize.qmd
-          text: Module 4-Descriptive statistics and visualization
-        - href: modules/m5_eda_spatial.qmd
-          text: Module 5-Descriptive spatial statistics
-        - href: modules/m6_inferential stats.qmd
-          text: Module 6-Inferential statistics
-        - href: modules/m7_tests_difference.qmd
-          text: Module 7-Tests of difference
-        - href: modules/m8_tests_association.qmd
-          text: Module 8-Tests of association
+  - id: modules-sidebar
+    title: "Course Modules"
+    style: floating
+    search: true
+    collapse-level: 1
+    contents:
+      - href: modules/index.qmd
+        text: Overview
+      - section: "Foundations"
+        contents:
+          - href: modules/m1_introduction.qmd
+            text: "1 · Introduction to R"
+          - href: modules/m2_datastructure.qmd
+            text: "2 · Data structure and formats"
+          - href: modules/m3_datawrangling.qmd
+            text: "3 · Data wrangling"
+      - section: "Descriptive statistics"
+        contents:
+          - href: modules/m4_data_visualize.qmd
+            text: "4 · Statistics and visualization"
+          - href: modules/m5_eda_spatial.qmd
+            text: "5 · Spatial statistics"
+      - section: "Inferential statistics"
+        contents:
+          - href: modules/m6_inferential_stats.qmd
+            text: "6 · Inferential statistics"
+          - href: modules/m7_tests_difference.qmd
+            text: "7 · Tests of difference"
+          - href: modules/m8_tests_association.qmd
+            text: "8 · Tests of association"
 
 format:
   html:

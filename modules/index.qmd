@@ -1,6 +1,24 @@
 ---
 title: "Geog4/6300: Course Modules"
 format: html
+toc: false
 ---
 
-This course is organized around a number of learning modules. Click on the links to the left to access them.
+This course is organized around eight learning modules. Use the links below or the sidebar to access them.
+
+## Foundations
+
+- [Module 1: Introduction to R](m1_introduction.qmd)
+- [Module 2: Data structure and formats](m2_datastructure.qmd)
+- [Module 3: Data wrangling](m3_datawrangling.qmd)
+
+## Descriptive statistics
+
+- [Module 4: Descriptive statistics and visualization](m4_data_visualize.qmd)
+- [Module 5: Descriptive spatial statistics](m5_eda_spatial.qmd)
+
+## Inferential statistics
+
+- [Module 6: Inferential statistics](m6_inferential_stats.qmd)
+- [Module 7: Tests of difference](m7_tests_difference.qmd)
+- [Module 8: Tests of association](m8_tests_association.qmd)

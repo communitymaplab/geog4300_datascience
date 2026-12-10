@@ -38,8 +38,6 @@ The main objectives of the course are as follows:
   5. Ability to use appropriate statistical techniques in tackling geographical problems.
   6. Ability to comprehend academic literature that uses statistical techniques.
 
-A more detailed list of skills that students will demonstrate through their coursework is available [on this learning standards page](learning_standards.qmd).
-
 # Where to find things
 
 - The [course syllabus](https://docs.google.com/document/d/1C1GHXTsvwvRl92LuJcXnIIgqvD3WQ9tmZ1REM0LTE_I/edit?usp=drive_link){target="_blank"} and [schedule](https://docs.google.com/spreadsheets/d/1kkK6xVx-wwIya_0yzGHPzkEqEGFJWAxO41vaOcfqs4Y/edit?usp=drive_link){target="_blank"} are both hosted on Google Drive. Click the links to find those. 
