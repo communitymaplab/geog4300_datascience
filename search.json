@@ -56,7 +56,8 @@
     "text": "NoteRelevant Learning Standards\n\n\n\n\nApply two-sample tests of difference and accurately interpret results in terms of hypothesis testing, statistical significance, and the direction and magnitude of any differences.\nConstruct contingency tables and apply chi-square tests to assess association between categorical variables, interpreting results in terms of significance and practical meaning.",
     "crumbs": [
       "Home",
-      "Module 7-Tests of difference"
+      "Inferential statistics",
+      "7 · Tests of difference"
     ]
   },
   {
@@ -67,7 +68,8 @@
     "text": "Readings\n\nChapter 35, T-Tests by Stephanie D’Costa in Critical Research Methods in Psychology\nChapter 5 The Chi-Square Test in Analyzing Categorical Data in R by Sarah Kaspar",
     "crumbs": [
       "Home",
-      "Module 7-Tests of difference"
+      "Inferential statistics",
+      "7 · Tests of difference"
     ]
   },
   {
@@ -78,7 +80,8 @@
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 7-Tests of difference"
+      "Inferential statistics",
+      "7 · Tests of difference"
     ]
   },
   {
@@ -89,7 +92,8 @@
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 7-Tests of difference"
+      "Inferential statistics",
+      "7 · Tests of difference"
     ]
   },
   {
@@ -100,7 +104,8 @@
     "text": "NoteRelevant Learning Standards\n\n\n\n\nLoad, manipulate, and perform mathematical operations on raster data, including multi-layer operations and unit conversions.\nConvert between spatial data types (e.g., non-spatial to spatial, vector/raster) to enable different forms of spatial analysis.\nApply zonal statistics to extract summary values from raster data for polygon and point vector datasets, and integrate those results with attribute data.\nCalculate and interpret descriptive spatial statistics such as mean center, and connect the geographic distribution of observations to patterns in the data.",
     "crumbs": [
       "Home",
-      "Module 5-Descriptive spatial statistics"
+      "Descriptive statistics",
+      "5 · Spatial statistics"
     ]
   },
   {
@@ -111,7 +116,8 @@
     "text": "Readings\n\nChapter 2 and 3 of Spatial Visualization with tmap by Martijn Tennekes and Kajub Nowosad",
     "crumbs": [
       "Home",
-      "Module 5-Descriptive spatial statistics"
+      "Descriptive statistics",
+      "5 · Spatial statistics"
     ]
   },
   {
@@ -122,7 +128,8 @@
     "text": "Videos\n\nSimple Features in R with the sf package by MarFishEco\nMaking maps in R using TMAP by Earth Analytics",
     "crumbs": [
       "Home",
-      "Module 5-Descriptive spatial statistics"
+      "Descriptive statistics",
+      "5 · Spatial statistics"
     ]
   },
   {
@@ -133,7 +140,8 @@
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 5-Descriptive spatial statistics"
+      "Descriptive statistics",
+      "5 · Spatial statistics"
     ]
   },
   {
@@ -144,7 +152,8 @@
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 5-Descriptive spatial statistics"
+      "Descriptive statistics",
+      "5 · Spatial statistics"
     ]
   },
   {
@@ -155,7 +164,8 @@
     "text": "NoteRelevant Learning Standards\n\n\n\n\nFilter, aggregate, and transform datasets using grouping and summary operations to answer specific analytical questions. (Labs 0, 1, 2, 3)\nJoin multiple datasets using appropriate join strategies and explain how different join types affect the resulting output. (Labs 0, 2, 3)\nReshape data between wide and long formats to meet the requirements of different analytical or visualization tasks. (Labs 1, 3)\nDerive new variables from existing ones through calculated transformations, including unit conversions, differences across time periods, and categorical dummy variables. (Labs 2, 3)",
     "crumbs": [
       "Home",
-      "Module 3-Data wrangling"
+      "Foundations",
+      "3 · Data wrangling"
     ]
   },
   {
@@ -166,7 +176,8 @@
     "text": "Readings\n\nData Wrangling: What it is, why it matters, & how to do it? by Syracuse University’s School of Information Studies\nMeasures of Central Tendency and Spread from Introduction to Statistics in the Psychological Sciences",
     "crumbs": [
       "Home",
-      "Module 3-Data wrangling"
+      "Foundations",
+      "3 · Data wrangling"
     ]
   },
   {
@@ -177,7 +188,8 @@
     "text": "Videos\n\nData wrangling with R in 27 minutes by Equitable Equations",
     "crumbs": [
       "Home",
-      "Module 3-Data wrangling"
+      "Foundations",
+      "3 · Data wrangling"
     ]
   },
   {
@@ -188,7 +200,8 @@
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 3-Data wrangling"
+      "Foundations",
+      "3 · Data wrangling"
     ]
   },
   {
@@ -199,7 +212,8 @@
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 3-Data wrangling"
+      "Foundations",
+      "3 · Data wrangling"
     ]
   },
   {
@@ -210,7 +224,8 @@
     "text": "This module will provide an introduction to the R software and environment. You’ll learn how to navigate the RStudio interface, how to import datasets, and the various types of R “objects,” such as vectors, lists, and data frames.",
     "crumbs": [
       "Home",
-      "Module 1-Introduction to R"
+      "Foundations",
+      "1 · Introduction to R"
     ]
   },
   {
@@ -221,7 +236,8 @@
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 1-Introduction to R"
+      "Foundations",
+      "1 · Introduction to R"
     ]
   },
   {
@@ -232,7 +248,8 @@
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 1-Introduction to R"
+      "Foundations",
+      "1 · Introduction to R"
     ]
   },
   {
@@ -296,7 +313,7 @@
     "href": "index.html",
     "title": "Geog4/6300: Data Science in Geography",
     "section": "",
-    "text": "Welcome\nWelcome to the online site for Geog4/6300: Data Science in Geography. This course is offered each fall within the University of Georgia’s Department of Geography. It provides a review/introduction to both geostatistical analysis and to using a code-based approach (specifically using R) for doing quantitative research.\nThis course is NOT a GIS class, but we will cover how to load and work with spatial data and use elements of spatial analysis. It spends more time on data cleaning and manipulation that most GIS coursework as well as reviewing statistical techniques such as tests of difference and regression modeling.\n\n\nBefore you start\nDownload and install the following\n\nThe R software package\nThe RStudio IDE\nGit (not required but recommended)\nGithub Desktop (not required but recommended)\n\nYou should also create an account on Github if you don’t already have one.\n\n\nCourse objectives and learning standards\nThe main objectives of the course are as follows:\n\nUnderstand basic concepts and methods of data collection and description\nUnderstand basic concepts of mathematical probability theory\nUnderstand the logic and practice of simple inferential statistics\nUnderstand correlation and regression analysis\nAbility to use appropriate statistical techniques in tackling geographical problems.\nAbility to comprehend academic literature that uses statistical techniques.\n\nA more detailed list of skills that students will demonstrate through their coursework is available on this learning standards page.\n\n\nWhere to find things\n\nThe course syllabus and schedule are both hosted on Google Drive. Click the links to find those.\nThe main content of the course is broken into modules, and this site will provide a page with resources relevant to each of them. This includes links to relevant scripts and datasets used in class. These are also available on the Github repository linked to this site. Click the Github link in the top menu bar for another way to find those.\nFor lab assignments, you will be creating a “fork” of a master lab repository on Github–creating your own copy. Once you are finished, you’ll submit a link to that repository on ELC. Click on the Labs link in the top menu bar to see links to the master lab templates.\nELC will be the place to go for recordings of our class sessions as well as things related to assessment.\nThe Resources page of this site has multiple online guides to help support your work and learning.\nWe will also often be using the Tidy Tuesday repository for in-class activities and group work."
+    "text": "Welcome\nWelcome to the online site for Geog4/6300: Data Science in Geography. This course is offered each fall within the University of Georgia’s Department of Geography. It provides a review/introduction to both geostatistical analysis and to using a code-based approach (specifically using R) for doing quantitative research.\nThis course is NOT a GIS class, but we will cover how to load and work with spatial data and use elements of spatial analysis. It spends more time on data cleaning and manipulation that most GIS coursework as well as reviewing statistical techniques such as tests of difference and regression modeling.\n\n\nBefore you start\nDownload and install the following\n\nThe R software package\nThe RStudio IDE\nGit (not required but recommended)\nGithub Desktop (not required but recommended)\n\nYou should also create an account on Github if you don’t already have one.\n\n\nCourse objectives and learning standards\nThe main objectives of the course are as follows:\n\nUnderstand basic concepts and methods of data collection and description\nUnderstand basic concepts of mathematical probability theory\nUnderstand the logic and practice of simple inferential statistics\nUnderstand correlation and regression analysis\nAbility to use appropriate statistical techniques in tackling geographical problems.\nAbility to comprehend academic literature that uses statistical techniques.\n\n\n\nWhere to find things\n\nThe course syllabus and schedule are both hosted on Google Drive. Click the links to find those.\nThe main content of the course is broken into modules, and this site will provide a page with resources relevant to each of them. This includes links to relevant scripts and datasets used in class. These are also available on the Github repository linked to this site. Click the Github link in the top menu bar for another way to find those.\nFor lab assignments, you will be creating a “fork” of a master lab repository on Github–creating your own copy. Once you are finished, you’ll submit a link to that repository on ELC. Click on the Labs link in the top menu bar to see links to the master lab templates.\nELC will be the place to go for recordings of our class sessions as well as things related to assessment.\nThe Resources page of this site has multiple online guides to help support your work and learning.\nWe will also often be using the Tidy Tuesday repository for in-class activities and group work."
   },
   {
     "objectID": "course_data.html",
@@ -331,10 +348,43 @@
     "href": "modules/index.html",
     "title": "Geog4/6300: Course Modules",
     "section": "",
-    "text": "This course is organized around a number of learning modules. Click on the links to the left to access them.",
+    "text": "This course is organized around eight learning modules. Use the links below or the sidebar to access them.",
     "crumbs": [
       "Home",
-      "Module overview"
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "modules/index.html#foundations",
+    "href": "modules/index.html#foundations",
+    "title": "Geog4/6300: Course Modules",
+    "section": "Foundations",
+    "text": "Foundations\n\nModule 1: Introduction to R\nModule 2: Data structure and formats\nModule 3: Data wrangling",
+    "crumbs": [
+      "Home",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "modules/index.html#descriptive-statistics",
+    "href": "modules/index.html#descriptive-statistics",
+    "title": "Geog4/6300: Course Modules",
+    "section": "Descriptive statistics",
+    "text": "Descriptive statistics\n\nModule 4: Descriptive statistics and visualization\nModule 5: Descriptive spatial statistics",
+    "crumbs": [
+      "Home",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "modules/index.html#inferential-statistics",
+    "href": "modules/index.html#inferential-statistics",
+    "title": "Geog4/6300: Course Modules",
+    "section": "Inferential statistics",
+    "text": "Inferential statistics\n\nModule 6: Inferential statistics\nModule 7: Tests of difference\nModule 8: Tests of association",
+    "crumbs": [
+      "Home",
+      "Overview"
     ]
   },
   {
@@ -345,7 +395,8 @@
     "text": "NoteRelevant learning standards\n\n\n\n\nClassify variables by measurement type (nominal, ordinal, interval, ratio) and justify those classifications with reference to the characteristics of the data. (Lab 1)\nDistinguish between vector and raster formats with spatial data.",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -356,7 +407,8 @@
     "text": "Videos\n\nNominal, Ordinal, Interval, and Ratio Data (Grad Coach)\nData types in R programming by R Programming 101\nVector vs Raster Data in GIS (Felt)",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -367,7 +419,8 @@
     "text": "Readings\n\nLevels of Measurement (LibreTexts)\nTypes of Objects in R by Dai Shizuka, Intro to R",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -378,7 +431,8 @@
     "text": "Scripts\n\nS03: APIs and online data\nS04: Vectors, lists, and data frames",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -389,7 +443,8 @@
     "text": "Slides for class\n\nL04-Reading data\nL05-Spatial data",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -400,7 +455,8 @@
     "text": "Readings\n\nGeospatial Data Types (Geoapify)\nGeocomputation with R, Chap. 2: Geographic Data in R\nR for Psychological Science: Chapter 13, R data types",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -411,7 +467,8 @@
     "text": "Videos\n\nVectors, data frames, and lists (Ben Stenhaug)\nVector vs Raster Data - GIS Explained (Mr Cognito)\nTBD on Simple features",
     "crumbs": [
       "Home",
-      "Module 2-Data Structure and Formats"
+      "Foundations",
+      "2 · Data structure and formats"
     ]
   },
   {
@@ -422,7 +479,8 @@
     "text": "NoteRelevant Learning Standards\n\n\n\n\nCreate effective data visualizations across multiple chart types (line, scatter, histogram, Q-Q plot), applying appropriate aesthetic choices such as color, grouping, and labeling. (Labs 1, 3, 4, 5)\nProduce and interpret confidence interval plots that enable visual comparison of means and uncertainty across groups or time periods. (Lab 3)\nVisualize spatial data using appropriate mapping tools, selecting suitable classification schemes and cartographic elements to support clear communication. (Labs 2, 3, 4, 6)\nArrange and present tabular results in a readable format appropriate for a technical document or report. (Labs 1, 2, 3, 4, 5)",
     "crumbs": [
       "Home",
-      "Module 4-Descriptive statistics and visualization"
+      "Descriptive statistics",
+      "4 · Statistics and visualization"
     ]
   },
   {
@@ -433,7 +491,8 @@
     "text": "Readings\n\nChapters 2 and 4 of Data Visualization by Claus Wilke\nChapter 3 of Data visualization: A Practical Introduction by Kieran Healy",
     "crumbs": [
       "Home",
-      "Module 4-Descriptive statistics and visualization"
+      "Descriptive statistics",
+      "4 · Statistics and visualization"
     ]
   },
   {
@@ -444,7 +503,8 @@
     "text": "Videos\n\nggplot2 explained in 5 minutes! by R for Ecology",
     "crumbs": [
       "Home",
-      "Module 4-Descriptive statistics and visualization"
+      "Descriptive statistics",
+      "4 · Statistics and visualization"
     ]
   },
   {
@@ -455,7 +515,8 @@
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 4-Descriptive statistics and visualization"
+      "Descriptive statistics",
+      "4 · Statistics and visualization"
     ]
   },
   {
@@ -466,62 +527,68 @@
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 4-Descriptive statistics and visualization"
+      "Descriptive statistics",
+      "4 · Statistics and visualization"
     ]
   },
   {
-    "objectID": "modules/m6_inferential stats.html",
-    "href": "modules/m6_inferential stats.html",
+    "objectID": "modules/m6_inferential_stats.html",
+    "href": "modules/m6_inferential_stats.html",
     "title": "Module 6: Statistical inference and generalization",
     "section": "",
     "text": "NoteRelevant Learning Standards\n\n\n\n\nExplaining how evidence from a sample supports conclusions about a population while acknowledging sampling variability and uncertainty.\nAssess the normality of a variable using multiple diagnostic approaches and use those results to select between parametric and non-parametric statistical tests.\nConstruct and interpret confidence intervals, explaining how factors such as sample size and spatial scale affect the precision of an estimate.",
     "crumbs": [
       "Home",
-      "Module 6-Inferential statistics"
+      "Inferential statistics",
+      "6 · Inferential statistics"
     ]
   },
   {
-    "objectID": "modules/m6_inferential stats.html#readings",
-    "href": "modules/m6_inferential stats.html#readings",
+    "objectID": "modules/m6_inferential_stats.html#readings",
+    "href": "modules/m6_inferential_stats.html#readings",
     "title": "Module 6: Statistical inference and generalization",
     "section": "Readings",
     "text": "Readings\n\nChap. 10, Estimating unknown quantities from a sample from Learning Statistics with R",
     "crumbs": [
       "Home",
-      "Module 6-Inferential statistics"
+      "Inferential statistics",
+      "6 · Inferential statistics"
     ]
   },
   {
-    "objectID": "modules/m6_inferential stats.html#videos",
-    "href": "modules/m6_inferential stats.html#videos",
+    "objectID": "modules/m6_inferential_stats.html#videos",
+    "href": "modules/m6_inferential_stats.html#videos",
     "title": "Module 6: Statistical inference and generalization",
     "section": "Videos",
     "text": "Videos\n\nThe Central Limit Theorem by Simple Learning Pro\nWhat Confidence Intervals Actually Mean by Foundations of Math",
     "crumbs": [
       "Home",
-      "Module 6-Inferential statistics"
+      "Inferential statistics",
+      "6 · Inferential statistics"
     ]
   },
   {
-    "objectID": "modules/m6_inferential stats.html#course-materials",
-    "href": "modules/m6_inferential stats.html#course-materials",
+    "objectID": "modules/m6_inferential_stats.html#course-materials",
+    "href": "modules/m6_inferential_stats.html#course-materials",
     "title": "Module 6: Statistical inference and generalization",
     "section": "Course materials",
     "text": "Course materials",
     "crumbs": [
       "Home",
-      "Module 6-Inferential statistics"
+      "Inferential statistics",
+      "6 · Inferential statistics"
     ]
   },
   {
-    "objectID": "modules/m6_inferential stats.html#additional-resources",
-    "href": "modules/m6_inferential stats.html#additional-resources",
+    "objectID": "modules/m6_inferential_stats.html#additional-resources",
+    "href": "modules/m6_inferential_stats.html#additional-resources",
     "title": "Module 6: Statistical inference and generalization",
     "section": "Additional Resources",
     "text": "Additional Resources",
     "crumbs": [
       "Home",
-      "Module 6-Inferential statistics"
+      "Inferential statistics",
+      "6 · Inferential statistics"
     ]
   },
   {
@@ -532,7 +599,8 @@
     "text": "NoteRelevant Learning Standards\n\n\n\n\nConduct correlation analysis across multiple variable pairs and evaluate results with respect to direction, magnitude, and significance, including changes in correlation structure across time periods or subgroups.\nBuild and interpret univariate and multivariate OLS regression models, explaining the role of each coefficient and evaluating overall model fit.\nDiagnose regression model assumptions by assessing residuals for normality, spatial autocorrelation, heteroskedasticity, and multicollinearity, and explain the implications of any violations for model interpretation.",
     "crumbs": [
       "Home",
-      "Module 8-Tests of association"
+      "Inferential statistics",
+      "8 · Tests of association"
     ]
   },
   {
@@ -543,7 +611,8 @@
     "text": "Readings\n\nChapter 12, Correlations by Makenzie O’Neil in Critical Research Methods in Psychology\nChapter 15 Linear Regression in Learning Statistics with R.",
     "crumbs": [
       "Home",
-      "Module 8-Tests of association"
+      "Inferential statistics",
+      "8 · Tests of association"
     ]
   },
   {
@@ -554,7 +623,8 @@
     "text": "Course materials\n\nScripts\n\nS20: Correlation\nS21: Univariate regression\nS22: Multivariate regression\nS23: Machine learning 101\n\n\n\nSlides for class\n\nL15: Correlation and writing about numbers\nL16: Univariate regression",
     "crumbs": [
       "Home",
-      "Module 8-Tests of association"
+      "Inferential statistics",
+      "8 · Tests of association"
     ]
   },
   {
@@ -565,7 +635,8 @@
     "text": "Additional Resources\n\nReadings\n\nChapters 6.2 and 6.3 on correlation and linear modeling in An Introduction to R\nRandom Forests in R — Build, Tune, and Interpret in rguides\n\n\n\nVideos\n\nBy Numiqo:\n\nLearn Correlation Analysis Fast-Part of a playlist\nRegression Analysis: An Easy and Clear Beginner’s Guide-includes linear and logistric regression. Highlighted videos below\n\nSimple Linear Regression\nMultiple Linear Regression\n\n\nBy R Programming 101\n\nSimple Linear Regression (part of a playlist)\nAdding variables to your multiple regression model\nMultiple regression. How to deal with outliers and colliniarity\nMultiple regression - making sure that your assumptions are met\n\nBy Equitable Equations\n\nCorrelation testing in R\nSimple linear regression in R\nNot-so-simple linear regression with R-uses the tidymodels package to do a little predictive modeling. Also a deeper walkthrough on diagnostic plots and model diagnostic from the broom package.\nMultiple linear regression in R\n\nOthers\n\nVisualization of correlation matrix in R using ggcorrplot by Abhinav Agrawal\nHow to create correlation plots in R by The Data Digest\nRandom Forests Part 1 - Building, Using and Evaluating by StatQuest\nVisual Guide to Random Forests by Econoscent\nRandom Forest in R by Simplilearn",
     "crumbs": [
       "Home",
-      "Module 8-Tests of association"
+      "Inferential statistics",
+      "8 · Tests of association"
     ]
   }
 ]
